@@ -1,0 +1,10 @@
+#!/bin/bash
+#PBS -N jacobi_single_cpu
+#PBS -l select=1:ncpus=1
+#PBS -l walltime=01:00:00
+
+# skok do adresare, ze ktereho poustim skript - pripadne pevne nastavim cestu
+cd $PBS_O_WORKDIR
+
+# pusteni skriptu jacobi serial pro n8192
+./jacobi > n8192
